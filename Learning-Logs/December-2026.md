@@ -1,5 +1,11 @@
 # December 2026 Learning Log
 
+## 2026-12-12 — SQL filtering and joins practice
+
+Practiced `IN`, `AND`, comparison operators, `LIKE`, `INNER JOIN`, `LEFT JOIN`, and `FULL JOIN`. The examples are query practice and do not assert any particular table data or results.
+
+See [the filtering and joins practice queries](../SQL/Practice/filtering-and-joins-practice.sql).
+
 ## 2026-12-10 — SQL INNER JOIN and LEFT JOIN practice
 
 Practiced writing `INNER JOIN` and `LEFT JOIN` queries between `customers` and `orders` using `customer_id` as the matching key. The examples select customer and order fields without assuming any particular table contents or query results.
