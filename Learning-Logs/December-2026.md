@@ -1,5 +1,17 @@
 # December 2026 Learning Log
 
+## 2026-12-14 — SQL multi-table joins practice
+
+Practiced using multi-table `LEFT JOIN`s to retrieve orders with related customer, product, and employee details.
+
+See [the multi-table joins query](../SQL/Joins/multi-table-joins.sql).
+
+## 2026-12-15 — SQL set operators and archived orders practice
+
+Practiced `UNION`, `UNION ALL`, `EXCEPT`, and `INTERSECT`, and combining current and archived orders into one report.
+
+See [the set operator queries](../SQL/Set-Operators/set-operators.sql).
+
 ## 2026-12-12 — SQL filtering and joins practice
 
 Practiced `IN`, `AND`, comparison operators, `LIKE`, `INNER JOIN`, `LEFT JOIN`, and `FULL JOIN`. The examples are query practice and do not assert any particular table data or results.
