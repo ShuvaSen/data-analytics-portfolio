@@ -1,5 +1,11 @@
 # December 2026 Learning Log
 
+## 2026-12-17 — SQL string functions practice
+
+Practiced SQL Server string functions for concatenation, case conversion, trimming, replacement, character extraction, and substring operations.
+
+See [the string functions queries](../SQL/Functions/string-functions.sql).
+
 ## 2026-12-14 — SQL multi-table joins practice
 
 Practiced using multi-table `LEFT JOIN`s to retrieve orders with related customer, product, and employee details.
