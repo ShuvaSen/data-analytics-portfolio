@@ -1,5 +1,11 @@
 # December 2026 Learning Log
 
+## 2026-12-19 — SQL date functions and date filtering practice
+
+Practiced SQL date functions for extracting and truncating date components, counting orders by month, and filtering orders by month.
+
+See [the date functions and filtering queries](../SQL/Functions/date-functions-and-filtering.sql).
+
 ## 2026-12-17 — SQL string functions practice
 
 Practiced SQL Server string functions for concatenation, case conversion, trimming, replacement, character extraction, and substring operations.
